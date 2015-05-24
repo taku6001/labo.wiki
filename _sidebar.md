@@ -1,1 +1,1 @@
-[HOME]
+[HOME](https://github.com/taku6001/labo/wiki)
